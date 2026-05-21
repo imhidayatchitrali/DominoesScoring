@@ -1,0 +1,14 @@
+{
+  "appId": "com.dominoes.scoring",
+  "appName": "Dominoes Scoring",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
